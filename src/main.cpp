@@ -48,7 +48,7 @@ int main(int argc, char* argv[]) {
     cout << "--- TOKENS ---\n";
     for (int i = 0; i < tokenCount; ++i) {
         cout << "Line " << tokens[i].line
-             << " | Type: " << tokens[i].type
+             << " | Type: " << tokenTypeToString(tokens[i].type)
              << " | Lexeme: " << tokens[i].lexeme << endl;
     }
 
